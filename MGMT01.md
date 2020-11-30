@@ -1,0 +1,1 @@
+MGMT01 is running Win server 2019 with a GUI.
