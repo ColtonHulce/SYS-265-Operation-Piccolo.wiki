@@ -1,1 +1,1 @@
-1)
+1) Installed DHCP on dhcp01 and 02, followed set up of https://www.lisenet.com/2018/configure-dhcp-failover-with-dynamic-dns-on-centos-7/ and cross referenced with http://steronius.blogspot.com/2015/10/dhcp-failover-on-rhel-7.html for config files, used git to pull config files to dhcp01/02, set wks01/02 to pull IP addresses 
