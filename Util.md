@@ -1,1 +1,1 @@
-Set IP of 172.16.1.22/24,
+Set IP of 172.16.1.22/24, Join the machine to the domain, add DNS records 
