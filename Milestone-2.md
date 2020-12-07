@@ -22,7 +22,7 @@ Video demo at: [https://drive.google.com/file/d/17ncvSYQfNIj2u0rNSn43gojO00B3S3D
 * systemctl restart dhcpd
 
 5) Set wks01/02 to DHCP and verify that addresses are being assigned properly and DHCP 1 and 2 are working
-6) Set up util (set networking, hostname, etc) and set up mgmt02
+6) Set up util (set networking, hostname, joined to the domain, etc) and set up mgmt02
 7) Install Ansible on MGMT02
 8) Create the user Ansible on util and create the file /etc/sudoers.d/sys265
 9) On MGMT02 create the file /ansible/inventory.txt and place all hosts within the tag that you would like them in (we used Windows and Linux to separate).
