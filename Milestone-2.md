@@ -1,3 +1,4 @@
+Video demo at: [https://drive.google.com/file/d/17ncvSYQfNIj2u0rNSn43gojO00B3S3D0/view?usp=sharing](https://drive.google.com/file/d/17ncvSYQfNIj2u0rNSn43gojO00B3S3D0/view?usp=sharing)
 1) Installed DHCP on dhcp01 and 02 through the following commands:
 
 * yum install dhcp
