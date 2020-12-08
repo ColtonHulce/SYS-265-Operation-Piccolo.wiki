@@ -1,1 +1,1 @@
-for Background image: store jpg image in a location accessible to computers with no login needed. Create a gpo called background in piccoloUsers. Set User Configuration> policies> Administrative Templates> Desktop> Desktop> Desktop Wallpaper. Set the Wallpaper path to the networkshare. 
+1. for Background image: store jpg image in a location accessible to computers with no login needed. Create a gpo called background in piccoloUsers. Set User Configuration> policies> Administrative Templates> Desktop> Desktop> Desktop Wallpaper. Set the Wallpaper path to the networkshare. 
