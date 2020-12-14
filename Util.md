@@ -1,4 +1,4 @@
-Set IP of 172.16.1.22/24, Join the machine to the domain, add DNS records, add user named ansible to be used for ansible, 
+Util is a CentOS 7 box configured with an IP address of 172.16.1.22/24, and is domain joined to piccolo.local. It has a user named Ansible which is used for any Ansible commands.
 
 | Requirement/POC | Test | Expected Results | Actual Results | Pass/Fail |
 | --------------- | ---- | ---------------- | -------------- | --------- |
